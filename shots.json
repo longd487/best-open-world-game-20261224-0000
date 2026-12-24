@@ -1,0 +1,6 @@
+[
+  { "name": "1-village-dawn.jpg", "query": "?shot=village&seed=first-bell" },
+  { "name": "2-road-journey.jpg", "query": "?shot=road&seed=first-bell" },
+  { "name": "3-shrine-night.jpg", "query": "?shot=shrine&seed=first-bell" },
+  { "name": "4-camp-dusk.jpg", "query": "?shot=camp&seed=first-bell" }
+]
